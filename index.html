@@ -1,0 +1,43 @@
+<!-- 📄 File-by-file Explanation (WHAT & WHY)
+1️⃣ index.html — Entry Point (Auth Page)
+Purpose=>
+Login
+Signup
+What it does=>
+Contains forms
+Loads JS
+Nothing else
+What it must NOT do=>
+No business logic
+No auth logic
+No localStorage access
+Mental model=>
+“This page just collects input.” -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>DevTrack - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h2>Signup</h2>
+<input id="signup-name" placeholder="Name">
+<input id="signup-email" placeholder="Email">
+<input id="signup-password" type="password" placeholder="Password">
+<button id="signup-btn">Signup</button>
+<p id="signup-msg"></p>
+
+<hr>
+
+<h2>Login</h2>
+<input id="login-email" placeholder="Email">
+<input id="login-password" type="password" placeholder="Password">
+<button id="login-btn">Login</button>
+<p id="login-msg"></p>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html> 

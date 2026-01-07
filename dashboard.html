@@ -1,0 +1,91 @@
+<!-- 2️⃣ dashboard.html — Main Application UI
+Purpose=>
+Tasks
+Learning tracker
+Stats
+Theme toggle
+What it does=
+Shows data
+Triggers actions (clicks)
+What it must NOT do=>
+No data processing
+No calculations
+No storage logic
+Mental model=>
+“This page only displays state.” -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DevTrack Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <h1 id="welcome-text"></h1>
+  <button id="logout-btn">Logout</button>
+  <button id="theme-toggle-btn">Toggle Theme</button>
+
+
+  <hr>
+
+  <!-- TASKS SECTION -->
+  <h2>Tasks</h2>
+
+  <div>
+    <input id="task-title" placeholder="Task title" />
+    
+    <select id="task-priority">
+      <option value="low">Low</option>
+      <option value="medium" selected>Medium</option>
+      <option value="high">High</option>
+    </select>
+
+    <button id="add-task-btn">Add Task</button>
+  </div>
+
+  <p id="task-msg"></p>
+
+  <div>
+    <select id="task-filter">
+      <option value="all">All</option>
+      <option value="completed">Completed</option>
+      <option value="pending">Pending</option>
+    </select>
+
+    <select id="task-sort">
+      <option value="">No Sorting</option>
+      <option value="date">By Due Date</option>
+      <option value="priority">By Priority</option>
+    </select>
+  </div>
+
+  <ul id="task-list"></ul>
+
+  <hr>
+
+  <!-- LEARNING TRACKER SECTION -->
+  <h2>Learning Tracker</h2>
+
+  <div>
+    <input id="learning-topic" placeholder="Topic" />
+    <input id="learning-resource" placeholder="Resource link" />
+    <input id="learning-time" type="number" placeholder="Minutes spent" />
+    <button id="add-learning-btn">Add</button>
+  </div>
+
+  <p id="learning-msg"></p>
+
+  <ul id="learning-list"></ul>
+
+  <p id="learning-stats"></p>
+
+  <hr>
+
+  <!-- SCRIPT -->
+  <script type="module" src="js/dashboard.js"></script>
+
+</body>
+</html>
